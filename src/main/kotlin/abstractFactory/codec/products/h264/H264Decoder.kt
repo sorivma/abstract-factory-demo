@@ -1,8 +1,8 @@
-package codec.products.h264
+package abstractFactory.codec.products.h264
 
-import codec.products.Decoder
-import codec.products.h264.const.H264
-import codec.products.util.EncodingUtils
+import abstractFactory.codec.products.Decoder
+import abstractFactory.codec.products.h264.const.H264
+import abstractFactory.codec.products.util.EncodingUtils
 import kotlin.experimental.inv
 
 internal class H264Decoder: Decoder {

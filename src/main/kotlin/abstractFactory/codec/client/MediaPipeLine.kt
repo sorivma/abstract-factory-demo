@@ -1,6 +1,6 @@
-package codec.client
+package abstractFactory.codec.client
 
-import codec.MediaCodecFactory
+import abstractFactory.codec.MediaCodecFactory
 
 class MediaPipeLine(
     private val factory: MediaCodecFactory

@@ -1,4 +1,4 @@
-package codec.config
+package abstractFactory.codec.config
 
 enum class SupportedCodec {
     VP9,

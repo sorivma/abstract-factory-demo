@@ -1,9 +1,9 @@
-package codec.config
+package abstractFactory.codec.config
 
-import codec.MediaCodecFactory
-import codec.client.MediaPipeLine
-import codec.products.h264.H264Factory
-import codec.products.vp9.VP9Factory
+import abstractFactory.codec.MediaCodecFactory
+import abstractFactory.codec.client.MediaPipeLine
+import abstractFactory.codec.products.h264.H264Factory
+import abstractFactory.codec.products.vp9.VP9Factory
 
 object CodecConfigurator {
     fun configure(codec: SupportedCodec): MediaPipeLine {

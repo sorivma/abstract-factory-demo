@@ -1,4 +1,4 @@
-package codec.products.util
+package abstractFactory.codec.products.util
 
 object EncodingUtils {
     fun assertPrefix(

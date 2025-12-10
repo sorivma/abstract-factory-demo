@@ -1,8 +1,8 @@
-package codec.products.vp9
+package abstractFactory.codec.products.vp9
 
-import codec.products.Decoder
-import codec.products.util.EncodingUtils
-import codec.products.vp9.const.VP9
+import abstractFactory.codec.products.Decoder
+import abstractFactory.codec.products.util.EncodingUtils
+import abstractFactory.codec.products.vp9.const.VP9
 
 internal class VP9Decoder : Decoder {
     override fun decode(packet: ByteArray): ByteArray {

@@ -1,5 +1,7 @@
-import codec.config.CodecConfigurator
-import codec.config.SupportedCodec
+package abstractFactory
+
+import abstractFactory.codec.config.CodecConfigurator
+import abstractFactory.codec.config.SupportedCodec
 
 fun main() {
     val frames = IntRange(1, 1000).map {
